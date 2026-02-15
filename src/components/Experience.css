@@ -1,0 +1,241 @@
+/* ── Experience ── */
+.experience { background: var(--bg-secondary); }
+
+/* Company card */
+.exp__company-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding: 32px;
+  background: linear-gradient(135deg, var(--bg-card), rgba(0, 212, 255, 0.04));
+  border-color: rgba(0, 212, 255, 0.15);
+}
+
+.exp__company-logo {
+  font-size: 36px;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-dim);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.exp__company-name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.exp__role {
+  font-size: 15px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.exp__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.exp__location {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.exp__summary {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  max-width: 600px;
+}
+
+/* Client tabs */
+.exp__clients { display: flex; flex-direction: column; gap: 0; }
+
+.exp__tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding-bottom: 0;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0;
+}
+.exp__tabs::-webkit-scrollbar { display: none; }
+
+.exp__tab {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 20px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  color: var(--text-secondary);
+  margin-bottom: -1px;
+}
+
+.exp__tab:hover { color: var(--text-primary); }
+
+.exp__tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  background: rgba(0, 212, 255, 0.04);
+}
+
+.exp__tab-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: inherit;
+  display: block;
+}
+
+.exp__tab-domain {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+/* Tab panel */
+.exp__panel {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top: none;
+  border-color: var(--border-light);
+  animation: fadeIn 0.3s ease;
+}
+
+.exp__panel-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.exp__panel-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.exp__points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.exp__point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.exp__point-icon {
+  color: var(--accent);
+  font-size: 12px;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.exp__panel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Projects section */
+.exp__projects-section {
+  margin-top: 64px;
+}
+
+.exp__projects-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exp__projects-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.exp__projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.exp__project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exp__project-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exp__project-icon {
+  font-size: 24px;
+}
+
+.exp__project-name {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.exp__project-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.exp__project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .exp__company-card { flex-direction: column; }
+  .exp__projects-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .exp__projects-grid { grid-template-columns: 1fr; }
+}
