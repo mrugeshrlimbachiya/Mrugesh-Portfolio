@@ -4,7 +4,7 @@ import './About.css';
 
 const HIGHLIGHTS = [
   { icon: '🎓', label: 'Education', value: 'B.E. Computer Engineering (Hons. Cyber Security)', sub: 'University of Mumbai' },
-  { icon: '💼', label: 'Experience', value: '1+ Year Professional', sub: 'CMSS Pvt. Ltd' },
+  { icon: '💼', label: 'Experience', value: '2 Year Professional', sub: 'CMSS Pvt. Ltd' },
   { icon: '📍', label: 'Location',   value: 'Mumbai, India',         sub: 'Open to Remote' },
   { icon: '🚀', label: 'Interests',  value: 'Scalable Systems',      sub: 'Backend & Mobile' },
 ];
