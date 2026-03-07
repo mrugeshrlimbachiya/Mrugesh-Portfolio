@@ -103,8 +103,8 @@ export default function Hero() {
           {/* Stats row */}
           <div className="hero__stats">
             {[
-              { value: '1+',   label: 'Years Experience' },
-              { value: '10+',  label: 'Projects Shipped' },
+              { value: '2',   label: 'Years Experience' },
+              { value: '6+',  label: 'Projects Shipped' },
               { value: '4',    label: 'Enterprise Clients' },
               { value: '100%', label: 'Remote-Ready' },
             ].map(({ value, label }) => (
