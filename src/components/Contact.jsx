@@ -4,8 +4,8 @@ import './Contact.css';
 
 const SOCIALS = [
   { label: 'LinkedIn', icon: '💼', href: 'https://www.linkedin.com/in/mrugesh-limbachiya/', handle: '/mrugesh-limbachiya' },
-  { label: 'GitHub',   icon: '🐙', href: 'https://github.com/mrugeshrlimbachiya',         handle: '@mrugesh-limbachiya' },
-  { label: 'Medium',   icon: '✍️', href: 'https://medium.com/@mrugeshrlimbachiya',                   handle: '@mrugesh' },
+  { label: 'GitHub',   icon: '🐙', href: 'https://github.com/mrugeshrlimbachiya',         handle: '@mrugeshrlimbachiya' },
+  { label: 'Medium',   icon: '✍️', href: 'https://medium.com/@mrugeshrlimbachiya',                   handle: '@mrugeshrlimbachiya' },
   { label: 'Fiverr',   icon: '🟢', href: 'https://www.fiverr.com/s/38QXY5k',              handle: 'Hire on Fiverr' },
   { label: 'Upwork',   icon: '🔵', href: 'https://www.upwork.com/freelancers/~012e28d512247b11ec', handle: 'Hire on Upwork' },
 ];
