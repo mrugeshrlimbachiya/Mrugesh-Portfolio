@@ -57,12 +57,12 @@ export default function Contact() {
     try {
       // ── Replace this with your real API endpoint (EmailJS / Formspree / custom) ──
       // Example using Formspree:
-      // const res = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
-      //   method: 'POST',
-      //   headers: { 'Content-Type': 'application/json' },
-      //   body: JSON.stringify(fields),
-      // });
-      // if (!res.ok) throw new Error('Submission failed');
+      const res = await fetch('https://formspree.io/f/xqeyapaz', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(fields),
+      });
+      if (!res.ok) throw new Error('Submission failed');
 
       // Simulate network delay for demo:
       await new Promise((r) => setTimeout(r, 1500));
