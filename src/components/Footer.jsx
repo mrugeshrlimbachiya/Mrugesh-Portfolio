@@ -67,11 +67,11 @@ export default function Footer() {
       <div className="container footer__inner">
         {/* Brand */}
         <div className="footer__brand">
-          <a href="#hero" className="footer__logo">
+          <a href="#hero" className="footer__logo" onClick={() => window.scrollTo({top:0,behavior:'smooth'})}>
             <span className="footer__logo-bracket">&lt;</span>ML<span className="footer__logo-bracket"> /&gt;</span>
           </a>
           <p className="footer__tagline">
-            Building scalable systems, one commit at a time.
+            Building scalable fintech and enterprise systems with Java, Spring Boot, and cloud technologies.
           </p>
           <div className="footer__socials">
             {SOCIALS.map(({ label, href, svg }) => (
@@ -106,10 +106,11 @@ export default function Footer() {
         <div className="footer__hire">
           <p className="footer__nav-heading">Hire me</p>
           <ul className="footer__nav-list">
+            <li><a href="https://www.linkedin.com/in/mrugesh-limbachiya/" target="_blank" rel="noopener noreferrer" className="footer__nav-link">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/mrugeshrlimbachiya" target="_blank" rel="noopener noreferrer" className="footer__nav-link">GitHub ↗</a></li>
+            <li><a href="mailto:mrugeshrlimbachiya@gmail.com" className="footer__nav-link">Email ↗</a></li>
             <li><a href="https://www.fiverr.com/s/38QXY5k" target="_blank" rel="noopener noreferrer" className="footer__nav-link">Fiverr ↗</a></li>
             <li><a href="https://www.upwork.com/freelancers/~012e28d512247b11ec" target="_blank" rel="noopener noreferrer" className="footer__nav-link">Upwork ↗</a></li>
-            <li><a href="https://www.linkedin.com/in/mrugesh-limbachiya/" target="_blank" rel="noopener noreferrer" className="footer__nav-link">LinkedIn ↗</a></li>
-            <li><a href="mailto:mrugeshrlimbachiya@gmail.com" className="footer__nav-link">Email ↗</a></li>
           </ul>
         </div>
       </div>
@@ -118,10 +119,10 @@ export default function Footer() {
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
           <p className="footer__copy">
-            &copy; {year} Mrugesh Limbachiya. Built with React &amp; Vite.
+            &copy; {year} Mrugesh Limbachiya. All rights reserved.
           </p>
           <p className="footer__made">
-            Designed &amp; developed with <span aria-label="love">❤️</span> in Mumbai
+            Built with React, Vite & modern web technologies.
           </p>
         </div>
       </div>

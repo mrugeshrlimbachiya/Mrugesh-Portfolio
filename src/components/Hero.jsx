@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import './Hero.css';
 
-const ROLES = ['Software Engineer', 'Backend Architect', 'Android Developer', 'Microservices Builder'];
+const ROLES = ['scalable backend systems', 'microservices architectures', 'modern web applications', 'Android applications'];
 
 export default function Hero() {
   const roleRef   = useRef(null);
@@ -72,9 +72,10 @@ export default function Hero() {
 
           {/* Tagline */}
           <p className="hero__tagline">
-            Software Engineer crafting <strong>scalable backends</strong> and{' '}
-            <strong>intelligent mobile experiences</strong> with Java, Spring Boot,
-            Android &amp; microservices. Based in Mumbai, India.
+            Software Engineer crafting <strong>scalable backend systems</strong> and{' '}
+            <strong>secure mobile applications</strong> with Java, Spring Boot,
+            Android &amp; microservices. Experienced in <strong>fintech systems</strong>, API development, and optimizations.
+            Based in Mumbai, India.
           </p>
 
           {/* CTA buttons */}
@@ -104,9 +105,9 @@ export default function Hero() {
           <div className="hero__stats">
             {[
               { value: '2',   label: 'Years Experience' },
-              { value: '6+',  label: 'Projects Shipped' },
-              { value: '4',    label: 'Enterprise Clients' },
-              { value: '100%', label: 'Remote-Ready' },
+              { value: '8+',  label: 'Projects Shipped' },
+              { value: '4+',    label: 'Enterprise Clients' },
+              { value: 'Fintech', label: 'Domain Expertise' },
             ].map(({ value, label }) => (
               <div key={label} className="hero__stat">
                 <span className="hero__stat-value">{value}</span>
@@ -124,7 +125,7 @@ export default function Hero() {
               <div className="hero__avatar-initials">ML</div>
             </div>
             {/* Tech orbit chips */}
-            {['Java', 'Springboot', 'Android', 'Web Development'].map((tech, i) => (
+            {['Java', 'Spring Boot', 'Android', 'Web Development', 'Microservices'].map((tech, i) => (
               <div
                 key={tech}
                 className="hero__orbit-chip"
@@ -143,8 +144,8 @@ export default function Hero() {
             <pre className="hero__code-body"><code>{`const engineer = {
   name: "Mrugesh",
   stack: ["Java", "Spring Boot",
-          "Android", "AWS"],
-  passion: "scalable systems",
+          "Android", "Microservices"],
+  domain: "Fintech Systems",
   status: "open_to_work"
 };`}</code></pre>
           </div>

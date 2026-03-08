@@ -4,68 +4,52 @@ import './Certifications.css';
 
 const CERTS = [
   {
-    name:   'AWS Certified Cloud Practitioner',
-    issuer: 'Amazon Web Services (AWS)',
-    date:   '2024',
-    icon:   '☁️',
-    color:  '#ff9900',
-    url:    '#',
+    name: 'Introduction to Cybersecurity',
+    issuer: 'Cisco Networking Academy',
+    date: 'Dec 2023',
+    icon: '🔐',
+    color: '#1ba0d7',
+    url: 'https://www.credly.com/badges/96838e3f-2d1a-45ef-8eb5-fe62b7253e16/public_url',
   },
   {
-    name:   'Oracle Certified Associate: Java SE 8 Programmer',
-    issuer: 'Oracle',
-    date:   '2023',
-    icon:   '☕',
-    color:  '#f80000',
-    url:    '#',
+    name: 'Python Deep Learning for Beginners',
+    issuer: 'Infosys Springboard',
+    date: 'Jun 2023',
+    icon: '🐍',
+    color: '#3776ab',
+    url: 'https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0133013289933864969653_shared/1-c2f559ca-1a93-492a-accb-3e071effc1fe.pdf',
   },
   {
-    name:   'Spring Professional Certification',
-    issuer: 'VMware / Broadcom',
-    date:   '2024',
-    icon:   '🍃',
-    color:  '#6db33f',
-    url:    '#',
+    name: 'Multiplatform Mobile App Development with React Native (with Honors)',
+    issuer: 'Hong Kong University of Science and Technology',
+    date: 'Oct 2020',
+    icon: '📱',
+    color: '#61dafb',
+    url: 'https://www.coursera.org/account/accomplishments/certificate/MARLPRWXBMR2',
   },
   {
-    name:   'Android Developer Fundamentals',
-    issuer: 'Google',
-    date:   '2023',
-    icon:   '🤖',
-    color:  '#3ddc84',
-    url:    '#',
+    name: 'Managing Big Data with MySQL',
+    issuer: 'Duke University | Coursera',
+    date: 'Oct 2020',
+    icon: '🗄️',
+    color: '#00758f',
+    url: 'https://www.coursera.org/account/accomplishments/certificate/QFZUBENWQLUU',
   },
   {
-    name:   'Docker & Kubernetes Essentials',
-    issuer: 'Docker / CNCF',
-    date:   '2024',
-    icon:   '🐳',
-    color:  '#2496ed',
-    url:    '#',
+    name: 'Financial Markets (with Honors)',
+    issuer: 'Yale University | Coursera',
+    date: 'Sep 2020',
+    icon: '📈',
+    color: '#00356b',
+    url: 'https://www.coursera.org/account/accomplishments/certificate/HSMSC4FDJ8Q7',
   },
   {
-    name:   'Cybersecurity Fundamentals',
-    issuer: 'IBM SkillsBuild',
-    date:   '2022',
-    icon:   '🔐',
-    color:  '#0f62fe',
-    url:    '#',
-  },
-  {
-    name:   'Python for Data Science & AI',
-    issuer: 'IBM / Coursera',
-    date:   '2023',
-    icon:   '🐍',
-    color:  '#ffd43b',
-    url:    '#',
-  },
-  {
-    name:   'Microservices with Spring Cloud',
-    issuer: 'Udemy',
-    date:   '2024',
-    icon:   '🔗',
-    color:  'var(--accent)',
-    url:    '#',
+    name: 'HTML, CSS, and Javascript for Web Developers',
+    issuer: 'Johns Hopkins University | Coursera',
+    date: 'Sep 2020',
+    icon: '🌐',
+    color: '#f16529',
+    url: 'https://www.coursera.org/account/accomplishments/certificate/5N4X37C2MND6',
   },
 ];
 
@@ -77,7 +61,7 @@ export default function Certifications() {
       <div className="container">
         <div className="section-header">
           <p className="section-label">Certifications</p>
-          <h2 className="section-title">Credentials &amp; <span>learning</span></h2>
+          <h2 className="section-title">Certifications &amp; <span>Courses</span></h2>
         </div>
 
         <div className={`certs__grid reveal ${visible ? 'visible' : ''}`} ref={ref}>

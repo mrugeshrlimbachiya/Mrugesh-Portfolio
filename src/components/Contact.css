@@ -35,7 +35,11 @@
 }
 
 /* Email */
-.contact__email-block { }
+.contact__email-block {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
 
 .contact__email-label {
   font-size: 11px;
@@ -50,11 +54,26 @@
   font-weight: 500;
   color: var(--accent);
   text-decoration: none;
-  word-break: break-all;
-  transition: opacity 0.2s;
+  transition: opacity 0.2s, color 0.2s;
 }
 
-.contact__email:hover { opacity: 0.8; }
+.contact__email:hover {
+  opacity: 0.9;
+}
+
+.contact__email-item:hover {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,255,255,0.12);
+  transform: translateY(-1px);
+}
+
+.contact__email-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: all 0.2s ease;
+}
 
 /* Socials */
 .contact__socials-label {

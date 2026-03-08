@@ -1,73 +1,101 @@
-/* ── Navbar ── */
+/* ───────────────── NAVBAR ───────────────── */
+
 .navbar {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
+  inset: 0 0 auto 0;
   z-index: 1000;
+
   padding: 20px 0;
-  transition: all 0.35s ease;
+
+  transition:
+    background 0.35s ease,
+    padding 0.35s ease,
+    box-shadow 0.35s ease;
+
+  width: 100%;
 }
 
+/* Scroll state */
+
 .navbar--scrolled {
-  background: rgba(8, 12, 20, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
+  background: rgba(8, 12, 20, 0.75);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+
   padding: 14px 0;
+
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
 }
+
+/* Inner container */
 
 .navbar__inner {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 36px;
 }
 
-/* Logo */
+/* ───────── LOGO ───────── */
+
 .navbar__logo {
   font-family: var(--font-display);
   font-size: 22px;
   font-weight: 800;
-  color: var(--text-primary);
   letter-spacing: -0.02em;
-  flex-shrink: 0;
+
+  color: var(--text-primary);
+
   text-decoration: none;
+
+  flex-shrink: 0;
 }
 
 .navbar__logo-bracket {
   color: var(--accent);
 }
 
-/* Desktop nav links */
+/* ───────── LINKS ───────── */
+
 .navbar__links {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+
   margin-left: auto;
 }
 
 .navbar__link {
-  font-family: var(--font-body);
   font-size: 14px;
   font-weight: 500;
+
   color: var(--text-secondary);
+
   padding: 8px 14px;
   border-radius: 6px;
-  transition: all 0.2s ease;
+
   text-decoration: none;
+
   position: relative;
+
+  transition: color 0.25s ease;
 }
 
 .navbar__link::after {
   content: '';
+
   position: absolute;
+
   bottom: 4px;
   left: 50%;
   transform: translateX(-50%);
+
   width: 0;
   height: 2px;
+
   background: var(--accent);
-  border-radius: 1px;
+
   transition: width 0.25s ease;
 }
 
@@ -81,57 +109,85 @@
   width: calc(100% - 28px);
 }
 
-/* CTA */
+/* ───────── CTA ───────── */
+
 .navbar__cta {
-  padding: 10px 22px;
+  padding: 9px 20px;
   font-size: 14px;
+
+  margin-left: 6px;
+
   flex-shrink: 0;
 }
 
-/* Hamburger */
+.navbar__cta-group{
+display:flex;
+gap:8px;
+}
+
+/* ───────── HAMBURGER ───────── */
+
 .navbar__hamburger {
   display: none;
+
   flex-direction: column;
   gap: 5px;
+
   background: none;
   border: none;
+
   cursor: pointer;
+
   padding: 8px;
-  margin-left: auto;
+
+  /* Push to the far right */
+  margin-left: auto; 
+  
+  /* ADDED: Keep hamburger above the mobile menu overlay */
+  position: relative;
+  z-index: 1001; 
 }
 
 .navbar__hamburger span {
-  display: block;
   width: 24px;
   height: 2px;
+
   background: var(--text-primary);
+
   border-radius: 2px;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  transform-origin: center;
+
+  transition: all 0.3s cubic-bezier(.4,0,.2,1);
 }
 
 .navbar__hamburger.open span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
+
 .navbar__hamburger.open span:nth-child(2) {
   opacity: 0;
-  transform: scaleX(0);
 }
+
 .navbar__hamburger.open span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Mobile menu */
+/* ───────── MOBILE MENU ───────── */
+
 .navbar__mobile {
   display: none;
+
   position: fixed;
   inset: 0;
-  background: rgba(8, 12, 20, 0.97);
-  backdrop-filter: blur(20px);
+
+  background: rgba(8,12,20,0.97);
+  backdrop-filter: blur(22px);
+
   z-index: 999;
+
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.3s ease;
+
+  transition: opacity .35s ease;
 }
 
 .navbar__mobile--open {
@@ -142,29 +198,35 @@
 .navbar__mobile-links {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+
   justify-content: center;
+
   height: 100%;
-  padding: 80px 32px 40px;
-  gap: 8px;
+
+  padding: 80px 32px;
+
+  gap: 12px;
 }
 
 .navbar__mobile-link {
   font-family: var(--font-display);
-  font-size: clamp(28px, 6vw, 40px);
+
+  font-size: clamp(26px,6vw,38px);
   font-weight: 700;
+
   color: var(--text-secondary);
-  display: flex;
-  align-items: baseline;
-  gap: 16px;
+
   text-decoration: none;
-  transition: color 0.2s ease;
+
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+
   opacity: 0;
-  animation: none;
 }
 
 .navbar__mobile--open .navbar__mobile-link {
-  animation: fadeInUp 0.4s ease forwards;
+  animation: fadeInUp .45s forwards;
 }
 
 .navbar__mobile-link:hover {
@@ -172,17 +234,108 @@
 }
 
 .navbar__mobile-num {
-  font-family: var(--font-body);
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: .1em;
+
   color: var(--accent);
-  letter-spacing: 0.1em;
 }
 
-/* Responsive */
+/* ───────── MOBILE CTA STYLING ───────── */
+
+.navbar__mobile-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
+  
+  /* Matches the fade-in animation of the links */
+  opacity: 0;
+}
+
+.navbar__mobile--open .navbar__mobile-ctas {
+  animation: fadeInUp .45s forwards;
+}
+
+/* Ensure buttons take full width on small screens */
+.navbar__mobile-ctas .btn {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Add this to your existing animations if not present */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ───────── RESPONSIVE ───────── */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+  .navbar__links {
+    gap: 2px;
+  }
+
+  .navbar__link {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+
+}
+
+/* Mobile */
+
 @media (max-width: 900px) {
+  /* Hide desktop links */
   .navbar__links { display: none; }
-  .navbar__cta   { display: none; }
-  .navbar__hamburger { display: flex; }
-  .navbar__mobile    { display: block; }
+
+  /* FIX: Hide the entire group container, not just the buttons inside it */
+  .navbar__cta-group { display: none; }
+
+  /* Show hamburger */
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar__mobile {
+    display: block;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 16px 0;
+  }
+
+  .navbar__logo {
+    font-size: 20px;
+  }
+
+  .navbar__mobile-links {
+    padding: 70px 24px;
+  }
+
+}
+
+/* Ultra wide screens */
+
+@media (min-width: 1600px) {
+
+  .navbar__inner {
+    gap: 48px;
+  }
+
 }

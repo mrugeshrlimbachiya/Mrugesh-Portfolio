@@ -4,18 +4,18 @@ import './About.css';
 
 const HIGHLIGHTS = [
   { icon: '🎓', label: 'Education', value: 'B.E. Computer Engineering (Hons. Cyber Security)', sub: 'University of Mumbai' },
-  { icon: '💼', label: 'Experience', value: '2 Year Professional', sub: 'CMSS Pvt. Ltd' },
+  { icon: '💼', label: 'Experience', value: '2 Years Professional', sub: 'CMSS Pvt. Ltd' },
   { icon: '📍', label: 'Location',   value: 'Mumbai, India',         sub: 'Open to Remote' },
-  { icon: '🚀', label: 'Interests',  value: 'Scalable Systems',      sub: 'Backend & Mobile' },
+  { icon: '🚀', label: 'Focus',  value: 'Scalable Systems',      sub: 'Backend & Mobile' },
 ];
 
 const STRENGTHS = [
   'Designing & building high-performance REST APIs and microservices',
-  'Android application development — Java & Kotlin migrations',
-  'Integrating financial-grade security with Spring Security & OAuth2',
+  'Android application development',
+  'Implementing secure authentication and authorization using Spring Security',
   'Database optimisation across MySQL, PostgreSQL, SQL Server',
   'Cloud infrastructure on AWS (EC2, S3, IAM, RDS)',
-  'AI-assisted test generation & SonarQube quality gates',
+  'Automated testing and code quality enforcement using JUnit and SonarQube',
 ];
 
 export default function About() {
@@ -26,31 +26,33 @@ export default function About() {
       <div className="container">
         <div className="section-header">
           <p className="section-label">About Me</p>
-          <h2 className="section-title">The person behind <span>the code</span></h2>
+          <h2 className="section-title">Engineer behind <span>the systems</span></h2>
         </div>
 
         <div className={`about__grid reveal ${visible ? 'visible' : ''}`} ref={ref}>
           {/* Text block */}
           <div className="about__text">
             <p className="about__intro">
-              I&apos;m a <strong>Software Engineer</strong> with a passion for building
-              robust, scalable backend systems and intuitive mobile applications. My work
-              sits at the intersection of clean architecture, performance engineering, and
-              real-world enterprise constraints.
+              I&apos;m a <strong>Software Engineer</strong> focused on building
+              scalable backend systems and secure mobile applications. My work
+              combines clean architecture, performance optimisation, and
+              real-world enterprise constraints to deliver reliable production systems.
             </p>
             <p className="about__para">
-              Currently at <strong>CMSS Pvt. Ltd</strong>, I contribute to mission-critical
-              systems for tier-1 clients including <em>Aditya Birla Group, NKGSB Bank,
-              Doha Bank,</em> and <em>SMFG India Credit.</em> My day-to-day spans REST API
-              optimisation, reactive programming with Spring WebFlux, Android
-              platform migrations, and rolling out microservices architectures that
-              handle high transaction volumes.
+              Currently at <strong>CMSS Pvt. Ltd</strong>, I contribute to
+              enterprise fintech systems for clients including
+              <em> Aditya Birla Group, NKGSB Co-operative Bank, Doha Bank,</em>
+              and <em>SMFG India Credit.</em> My work spans building and
+              optimising REST APIs, implementing reactive services with
+              Spring WebFlux, leading Android platform migrations,
+              and developing microservices that support high-volume
+              financial workflows.
             </p>
             <p className="about__para">
               I hold a <strong>B.E. in Computer Engineering with Honours in Cyber Security</strong>{' '}
-              from the University of Mumbai — a background that shapes how I approach
-              application security, secure coding practices, and regulatory compliance
-              in fintech environments.
+              from the University of Mumbai. This background influences how I
+              approach application security, secure coding practices, and
+              compliance requirements common in fintech platforms.
             </p>
 
             {/* Strengths */}

@@ -12,17 +12,16 @@ const EXPERIENCE = [
     location: 'Mumbai, India',
     logo:     '🏢',
     color:    'var(--accent)',
-    summary:  'Building enterprise-grade software solutions for major financial institutions and conglomerates across India and the Middle East.',
+    summary:  'Designing and delivering scalable fintech and enterprise software solutions for major banking institutions and global conglomerates across India and the Middle East.',
     clients: [
       {
         name:   'Aditya Birla Group',
         domain: 'Conglomerate / Fintech',
         points: [
           'Improved REST API throughput by 35% through query optimisation, caching strategies, and reactive programming with Spring WebFlux',
-          'Implemented OAuth2 & Spring Security enhancements, reducing security vulnerabilities by 40% per SonarQube audits',
-          'Led migration of legacy Android applications from Java to Kotlin, improving code maintainability and app performance',
-          'Deployed microservices architecture components on AWS EC2, with S3 for document storage and RDS for managed databases',
-          'Introduced AI-assisted test generation (GitHub Copilot + custom prompts), cutting manual test-writing time by 30%',
+          'Strengthened application security with OAuth2 and Spring Security, reducing vulnerabilities by 40% in SonarQube audits',
+          'Led migration of legacy Android applications from Java to Kotlin, improving maintainability and performance',
+          'Deployed microservices on AWS EC2 with S3 and RDS integration for scalable enterprise systems'
         ],
         tags: ['Java', 'Spring Boot', 'WebFlux', 'Kotlin', 'AWS', 'OAuth2'],
       },
@@ -30,7 +29,7 @@ const EXPERIENCE = [
         name:   'NKGSB Co-op Bank',
         domain: 'Banking & Finance',
         points: [
-          'Developed core banking transaction APIs with Spring Boot, serving 50,000+ active customers',
+          'Developed core banking transaction APIs with Spring Boot, supporting 1,00,000+ active customers and thousands of daily transactions',
           'Integrated multi-factor authentication flows and encrypted data pipelines for regulatory compliance (RBI guidelines)',
           'Optimised PostgreSQL queries, reducing average API response time from 800 ms to under 200 ms',
           'Built Android banking application features: biometric login, UPI payment flows, and statement generation',
@@ -74,13 +73,13 @@ const PROJECTS = [
     name:    'Android Fintech App',
     desc:    'Migrated a 3-year-old Java Android banking application to Kotlin Coroutines + Jetpack Compose, achieving 40% reduction in codebase size.',
     tags:    ['Kotlin', 'Jetpack Compose', 'Coroutines', 'MVVM'],
-    status:  'Shipped',
+    status:  'Released',
   },
   {
     name:    'Automated Test Suite Generator',
     desc:    'AI-powered tooling (Python + OpenAI API) that parses Spring Boot controller signatures and generates JUnit 5 + Mockito test skeletons automatically.',
     tags:    ['Python', 'OpenAI API', 'JUnit 5', 'Mockito'],
-    status:  'Internal Tool',
+    status:  'Internal',
   },
 ];
 
@@ -94,7 +93,7 @@ export default function Experience() {
       <div className="container">
         <div className="section-header">
           <p className="section-label">Experience</p>
-          <h2 className="section-title">Where I&apos;ve <span>contributed</span></h2>
+          <h2 className="section-title">Professional <span>Experience</span></h2>
         </div>
 
         {/* Work Experience */}

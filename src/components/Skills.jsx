@@ -6,7 +6,7 @@ const SKILL_GROUPS = [
   {
     category: 'Backend',
     icon:     '⚙️',
-    color:    'var(--accent)',
+    color:    '#8fb483',
     skills:   [
       { name: 'Java',         level: 90 },
       { name: 'Spring Boot',  level: 88 },
@@ -59,19 +59,27 @@ const SKILL_GROUPS = [
   },
 ];
 
-function SkillBar({ name, level, color, index }) {
-  const { ref, visible } = useReveal(0.1);
+function SkillBar({ name, level, color, visible, index }) {
   return (
-    <div className="skill-bar" ref={ref}>
+    <div className="skill-bar">
       <div className="skill-bar__header">
         <span className="skill-bar__name">{name}</span>
-        <span className="skill-bar__level" style={{ color }}>{level}%</span>
+        <span className="skill-bar__level" style={{ color }}>
+          {level}%
+        </span>
       </div>
-      <div className="skill-bar__track" role="progressbar" aria-valuenow={level} aria-valuemin="0" aria-valuemax="100" aria-label={`${name}: ${level}%`}>
+
+      <div
+        className="skill-bar__track"
+        role="progressbar"
+        aria-valuenow={level}
+        aria-valuemin="0"
+        aria-valuemax="100"
+      >
         <div
           className="skill-bar__fill"
           style={{
-            width:      visible ? `${level}%` : '0%',
+            width: visible ? `${level}%` : "0%",
             background: `linear-gradient(90deg, ${color}, ${color}88)`,
             transitionDelay: `${index * 0.05}s`,
           }}
@@ -108,6 +116,7 @@ export default function Skills() {
                     name={skill.name}
                     level={skill.level}
                     color={group.color}
+                    visible={visible}
                     index={i}
                   />
                 ))}

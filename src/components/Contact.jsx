@@ -6,8 +6,8 @@ const SOCIALS = [
   { label: 'LinkedIn', icon: '💼', href: 'https://www.linkedin.com/in/mrugesh-limbachiya/', handle: '/mrugesh-limbachiya' },
   { label: 'GitHub',   icon: '🐙', href: 'https://github.com/mrugeshrlimbachiya',         handle: '@mrugeshrlimbachiya' },
   { label: 'Medium',   icon: '✍️', href: 'https://medium.com/@mrugeshrlimbachiya',                   handle: '@mrugeshrlimbachiya' },
-  { label: 'Fiverr',   icon: '🟢', href: 'https://www.fiverr.com/s/38QXY5k',              handle: 'Hire on Fiverr' },
-  { label: 'Upwork',   icon: '🔵', href: 'https://www.upwork.com/freelancers/~012e28d512247b11ec', handle: 'Hire on Upwork' },
+  { label: 'Fiverr', icon: '🟢', href: 'https://www.fiverr.com/s/38QXY5k', handle: 'Freelance Profile' },
+  { label: 'Upwork', icon: '🔵', href: 'https://www.upwork.com/freelancers/~012e28d512247b11ec', handle: 'Freelance Profile' },
 ];
 
 const INITIAL = { name: '', email: '', subject: '', message: '' };
@@ -81,8 +81,8 @@ export default function Contact() {
           <p className="section-label">Contact</p>
           <h2 className="section-title">Let&apos;s <span>work together</span></h2>
           <p className="contact__subtitle">
-            Whether you have a project in mind, a job opportunity, or just want to say hello —
-            my inbox is always open.
+            Interested in collaborating, discussing an opportunity, or building something impactful?
+            Feel free to reach out — I typically respond within 24 hours.
           </p>
         </div>
 
@@ -92,15 +92,25 @@ export default function Contact() {
             <div className="contact__info-card card">
               <h3 className="contact__info-heading">Get in touch</h3>
               <p className="contact__info-text">
-                I&apos;m currently available for freelance work and open to full-time
-                opportunities. Response time is typically within 24 hours.
+                I'm open to freelance projects, consulting work, and full-time
+                software engineering opportunities. If you're building scalable
+                systems or fintech products, I'd love to connect.
               </p>
 
               <div className="contact__email-block">
-                <p className="contact__email-label">Email me directly</p>
-                <a href="mailto:mrugeshrlimbachiya@gmail.com" className="contact__email">
-                  mrugeshrlimbachiya@gmail.com
-                </a>
+                <div className="contact__email-item">
+                  <p className="contact__email-label">Prefer email?</p>
+                  <a href="mailto:mrugeshrlimbachiya@gmail.com" className="contact__email">
+                    mrugeshrlimbachiya@gmail.com
+                  </a>
+                </div>
+
+                <div className="contact__email-item">
+                  <p className="contact__email-label">Phone</p>
+                  <a href="tel:+917045539130" className="contact__email">
+                    +91 70455 39130
+                  </a>
+                </div>
               </div>
 
               {/* Social links */}
@@ -133,7 +143,7 @@ export default function Contact() {
               <div className="contact__success card">
                 <div className="contact__success-icon" aria-hidden="true">✅</div>
                 <h3>Message sent!</h3>
-                <p>Thanks for reaching out. I&apos;ll get back to you within 24 hours.</p>
+                <p>Thanks for reaching out! I&apos;ll review your message and get back to you within 24 hours.</p>
                 <button className="btn btn-outline" onClick={() => setStatus('idle')}>
                   Send another
                 </button>
@@ -194,7 +204,7 @@ export default function Contact() {
                   <textarea
                     id="message" name="message"
                     className="contact__textarea"
-                    placeholder="Tell me about your project, opportunity, or just say hi..."
+                    placeholder="Tell me about your project, collaboration idea, or opportunity..."
                     rows={5}
                     value={fields.message}
                     onChange={handleChange}
