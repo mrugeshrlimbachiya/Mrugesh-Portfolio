@@ -106,7 +106,7 @@ export default function Navbar() {
           {/* CTA */}
           <div className="navbar__cta-group">
             <a
-              href="https://drive.google.com/file/d/1QaF2QezdMbPyE5TCR5h-OiYJEoIniGK6/view"
+              href="https://drive.google.com/file/d/1g36OUfSKY_2PbmXDVoUDoP7KklB1FHTx/view"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-outline navbar__cta"
@@ -115,7 +115,7 @@ export default function Navbar() {
             </a>
 
             <a
-              href="https://drive.google.com/uc?export=download&id=1QaF2QezdMbPyE5TCR5h-OiYJEoIniGK6"
+              href="https://drive.google.com/uc?export=download&id=1g36OUfSKY_2PbmXDVoUDoP7KklB1FHTx"
               className="btn btn-outline navbar__cta"
             >
               Download CV ↓
@@ -156,7 +156,7 @@ export default function Navbar() {
           {/* Mobile-only CTA Group */}
           <div className="navbar__mobile-ctas" style={{ animationDelay: '0.4s' }}>
             <a
-              href="https://drive.google.com/file/d/1QaF2QezdMbPyE5TCR5h-OiYJEoIniGK6/view"
+              href="https://drive.google.com/file/d/1g36OUfSKY_2PbmXDVoUDoP7KklB1FHTx/view"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"
@@ -165,7 +165,7 @@ export default function Navbar() {
             </a>
             
             <a
-              href="https://drive.google.com/uc?export=download&id=1QaF2QezdMbPyE5TCR5h-OiYJEoIniGK6"
+              href="https://drive.google.com/uc?export=download&id=1g36OUfSKY_2PbmXDVoUDoP7KklB1FHTx"
               className="btn btn-outline"
               style={{ color: 'var(--text-primary)', borderColor: 'rgba(255,255,255,0.2)' }}
             >
