@@ -81,7 +81,7 @@ export default function Hero() {
           {/* CTA buttons */}
           <div className="hero__actions">
             <a
-              href="https://drive.google.com/file/d/1QaF2QezdMbPyE5TCR5h-OiYJEoIniGK6/view?usp=sharing"
+              href="https://drive.google.com/file/d/1g36OUfSKY_2PbmXDVoUDoP7KklB1FHTx/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary hero__btn"
